@@ -1,5 +1,8 @@
 package-as: DBM-Raids-Shadowlands
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
   DBM-Raids-Shadowlands/DBM-Shadowlands: DBM-Shadowlands
   DBM-Raids-Shadowlands/DBM-Raids-Shadowlands: DBM-Raids-Shadowlands

@@ -17,8 +17,8 @@ local L
 L= DBM:GetModLocalization(2428)
 
 L:SetOptionLocalization({
-	SortDesc 				= "Сортировать $spell:334755 на инфофрейме по наибольшему стаку дебаффов (вместо наименьшего)",
-	ShowTimeNotStacks		= "Показывать оставшееся время $spell:334755 на инфофрейме вместо количества стаков"
+	SortDesc 				= "Сортировать $spell:334755 на инфофрейме: сначала наибольшие стаки",
+	ShowTimeNotStacks		= "Показывать на инфофрейме оставшееся время $spell:334755 вместо стаков"
 })
 
 ---------------------------
@@ -38,13 +38,13 @@ L= DBM:GetModLocalization(2420)
 
 L:SetTimerLocalization{
 	timerDesiresContainer		= "Желания полны",
-	timerBottledContainer		= "Бутылка полная",
+	timerBottledContainer		= "Бутылка полна",
 	timerSinsContainer			= "Грехи полны",
-	timerConcentrateContainer	= "Концентрат полный"
+	timerConcentrateContainer	= "Концентрат полон"
 }
 
 L:SetOptionLocalization({
-	timerContainers2			= "Показывать таймер, который будет отображать прогресс заполнения контейнера и время, оставшееся до заполнения"
+	timerContainers2			= "Таймер заполнения контейнера (прогресс и время до заполнения)"
 })
 
 ---------------------------
@@ -63,14 +63,14 @@ L:SetOptionLocalization({
 L= DBM:GetModLocalization(2425)
 
 L:SetOptionLocalization({
-	ExperimentalTimerCorrection	= "Автоматически настраивать таймеры, когда способности попадают в очередь заклинаний из-за других способностей",
-	BladeMarking				= "Установить режим меток в рейде (если Вы лидер рейда, то перезапишет настройки рейда)",
+	ExperimentalTimerCorrection	= "Автокоррекция таймеров, когда способности встают в очередь за другими",
+	BladeMarking				= "Режим меток рейда (перезапишет настройки остальных, если Вы лидер рейда)",
 	SetOne						= "DBM по умолчанию",
 	SetTwo						= "BigWigs по умолчанию"
 })
 
 L:SetMiscLocalization({
-	DBMConfigMsg		= "Настройки иконок установлены ​​на %s для соответствия конфигурации лидера рейда."
+	DBMConfigMsg		= "Режим иконок изменён на %s — по настройке лидера рейда."
 })
 
 ---------------------------
@@ -93,7 +93,7 @@ L:SetGeneralLocalization({
 L= DBM:GetModLocalization(2435)
 
 L:SetOptionLocalization({
-	warnRemnant	= "Объявлять персональные стаки дебаффов Фрагмента"
+	warnRemnant	= "Объявлять Ваши стаки дебаффа «Фрагмент»"
 })
 
 L:SetMiscLocalization({
@@ -107,7 +107,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2442)
 
 L:SetOptionLocalization({
-	ContinueRepeating	= "Продолжать повторять крики о $spell:355240 и $spell:355245, пока дебаффы не исчезнут"
+	ContinueRepeating	= "Повторять крики о $spell:355240 и $spell:355245, пока дебаффы не спадут"
 })
 
 ---------------------------
@@ -141,9 +141,9 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2446)
 
 L:SetOptionLocalization({
-	IconBehavior	= "Установить режим меток в рейде (если Вы лидер рейда, то перезапишет настройки рейда)",
-	TypeOne			= "DBM по умолчанию (Ближний бой > Дальний бой)",
-	TypeTwo			= "BigWigs по умолчанию (порядок ведения журнала боя)"
+	IconBehavior	= "Режим меток рейда (перезапишет настройки остальных, если Вы лидер рейда)",
+	TypeOne			= "DBM по умолчанию (ближний бой > дальний бой)",
+	TypeTwo			= "BigWigs по умолчанию (порядок записи в журнал боя)"
 })
 
 L:SetMiscLocalization({
@@ -204,16 +204,16 @@ L:SetGeneralLocalization({
 L= DBM:GetModLocalization(2460)
 
 L:SetOptionLocalization({
-	RitualistIconSetting	= "Установить режим настройки меток Ритуалистов. Используется предпочтение лидера рейда, если он использует DBM.",
-	SetOne					= "Отличие от семян / Ночного охотника (без конфликтов) |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:16:32|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:16:32|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:16:32|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:48:64:16:32|t",--5-8 (по умолчанию)
-	SetTwo					= "Совпадение семян / Ночного охотника (конфликтует, если семена и ритуалисты в одно и то же время) |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:0:16|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:0:16|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:0:16|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:48:64:0:16|t"-- 1-4
+	RitualistIconSetting	= "Режим меток ритуалистов (приоритет у настройки лидера рейда с DBM)",
+	SetOne					= "Отличные от семян / Ночного охотника (без конфликтов) |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:16:32|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:16:32|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:16:32|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:48:64:16:32|t",--5-8 (по умолчанию)
+	SetTwo					= "Как у семян / Ночного охотника (конфликт при одновременных семенах и ритуалистах) |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:0:16|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:0:16|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:0:16|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:48:64:0:16|t"-- 1-4
 --	SetThree				= "Match seeds/Night Hunter (no conflicts, but requires raid members having extended icons properly installed to see them) |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:32:48|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:32:48|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:32:48|t |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:48:64:32:48|t"--9-12
 })
 
 L:SetMiscLocalization({
 	Deathtouch		= "Смертельное касание",
 	Dispel			= "Рассеивание",
-	ExtendReset		= "Настройка раскрывающегося списка значков Ритуалиста была сброшена из-за того, что Вы раньше использовали расширенные значки, но теперь не используете их"
+	ExtendReset		= "Настройка меток ритуалистов сброшена: расширенные метки больше не установлены"
 })
 
 ---------------------------
@@ -231,7 +231,7 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization({
-	timerComboCD		= "Отсчёт времени (с подсчетом) до перезарядки танкового комбо"
+	timerComboCD		= "Таймер (с подсчётом) до комбо-атаки танков"
 })
 
 ---------------------------
@@ -249,10 +249,10 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2469)
 
 L:SetOptionLocalization({
-	PairingBehavior		= "Установить режим мода для $spell:361989. Используется предпочтение лидера рейда, если он использует DBM",
-	Auto				= "Оповещать 'на тебе' с автоматически назначенным партнером. Облачка чата показывают уникальные символы для совпадений",
-	Generic				= "Оповещать 'на тебе' без назначенного партнера. Облачка чата показывают общие символы для двух дебаффов",--По умолчанию
-	None				= "Оповещать 'на тебе' без назначенного партнера. Без облачков чата"
+	PairingBehavior		= "Режим для $spell:361989 (приоритет у настройки лидера рейда с DBM)",
+	Auto				= "«На тебе» с автоназначением партнёра; в облачках чата — уникальные символы пар",
+	Generic				= "«На тебе» без партнёра; в облачках чата — общие символы для обоих дебаффов",--По умолчанию
+	None				= "«На тебе» без партнёра, без облачков чата"
 })
 
 L:SetMiscLocalization({
@@ -286,11 +286,11 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization({
-	timerPits			= "Отсчет времени до открытия лунок на полу, в которые можно упасть",
-	warnHealAzeroth		= "Показать предупреждение о том, когда Вам нужно исцелить Азерот (через механику боя) на мифической сложности, основываясь на стратегии гильдии Эхо",
-	warnDispel			= "Показать предупреждение о том, когда нужно рассеять $spell:363772 на мифической сложности, основываясь на стратегии гильдии Эхо",
-	timerHealAzeroth	= "Отсчет времени до того момента, когда Вам нужно исцелить Азерот (через механику боя) на мифической сложности, основываясь на стратегии гильдии Эхо",
-	timerDispels		= "Отсчет времени до того момента, когда нужно рассеять 'Смертный приговор' на мифической сложности, основываясь на стратегии гильдии Эхо"
+	timerPits			= "Таймер открытия лунок в полу (можно упасть)",
+	warnHealAzeroth		= "Предупреждение, когда нужно исцелить Азерот (мифик, по стратегии гильдии Эхо)",
+	warnDispel			= "Предупреждение, когда нужно рассеять $spell:363772 (мифик, по стратегии гильдии Эхо)",
+	timerHealAzeroth	= "Таймер до момента, когда нужно исцелить Азерот (мифик, по стратегии гильдии Эхо)",
+	timerDispels		= "Таймер до момента, когда нужно рассеять $spell:368591 (мифик, по стратегии гильдии Эхо)"
 })
 
 L:SetMiscLocalization({
